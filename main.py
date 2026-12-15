@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "3% left, and you're using it to film the sunset you ignored all day while standing next to a charger."
-MAX_CHARS = 200  # the gate accepts 1..200 characters
+MAX_CHARS = 200  # gate: 1..200 characters
 
 
 def entry_text():
